@@ -10,6 +10,12 @@ Power BI Theme Generator helps report developers create consistent visual styles
 
 The tool provides a simple interface for customizing colors, typography, and visual design settings, then generating a theme file ready to import into Power BI.
 
+## Preview
+
+![Power BI Theme Generator](screenshots/theme.png)
+
+[Try it online](https://zharfansolution.ir/tools/pbi-theme.php)
+
 ## Features
 
 - **RTL Support:** Designed with right-to-left language environments in mind.
